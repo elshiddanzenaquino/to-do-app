@@ -1,0 +1,136 @@
+/* ============ Global Styles ============ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ece9e6, #ffffff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  min-height: 100vh;
+}
+
+/* Main Title */
+h1 {
+  color: #333;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+/* ============ Form Styling ============ */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  width: 100%;
+  max-width: 500px;
+}
+
+#item-input {
+  flex: 1;
+  padding: 12px 15px;
+  font-size: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+#item-input:focus {
+  border-color: #4a90e2;
+  outline: none;
+  box-shadow: 0 0 8px rgba(74, 144, 226, 0.3);
+}
+
+#addButton {
+  padding: 12px 20px;
+  background-color: #4a90e2;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.1s ease;
+}
+
+#addButton:hover {
+  background-color: #357abd;
+}
+
+#addButton:active {
+  transform: scale(0.97);
+}
+
+/* ============ List Styling ============ */
+#item-list {
+  list-style: none;
+  width: 100%;
+  max-width: 500px;
+}
+
+#item-list li {
+  background: #fff;
+  padding: 14px 50px 14px 20px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  font-size: 1rem;
+  position: relative;
+  transition: 0.3s ease;
+  cursor: pointer;
+  border: 1px solid #e0e0e0;
+}
+
+#item-list li:hover {
+  background-color: #f7faff;
+  transform: translateX(3px);
+}
+
+/* Completed Task State */
+#item-list li.checked {
+  text-decoration: line-through;
+  color: #777;
+  background-color: #e0f7e9;
+  border-color: #a3d9b5;
+}
+
+/* ============ Close Button ============ */
+.close {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #ff4d4f;
+  color: white;
+  border: none;
+  font-size: 1.1rem;
+  font-weight: bold;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease, transform 0.1s ease;
+}
+
+.close:hover {
+  background: #d9363e;
+}
+
+.close:active {
+  transform: scale(0.9);
+}
+
+/* ============ Heading for List ============ */
+h2 {
+  margin-bottom: 10px;
+  color: #444;
+  font-size: 1.5rem;
+  font-weight: 600;
+}

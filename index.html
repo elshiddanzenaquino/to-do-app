@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="styles.css" />
+    <title>Todo App</title>
+  </head>
+
+  <body>
+    <h1>Todo App</h1>
+
+    <form id="add-item-form">
+      <input
+        type="text"
+        id="item-input"
+        name="taskName"
+        placeholder="Enter task"
+        required
+      />
+
+      <button type="submit" id="addButton">Add Item</button>
+    </form>
+
+    <!-- this is how to catch the data inside the list -->
+    <h2>My List</h2>
+    <ul id="item-list">
+      <!-- New list items will be added here -->
+    </ul>
+
+    <script src="index.js"></script>
+  </body>
+</html>
